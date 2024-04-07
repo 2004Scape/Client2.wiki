@@ -21,3 +21,5 @@ Welcome to the Client2 wiki!
 ![entities](https://github.com/2004scape/Client2/assets/76214316/5cbc79d1-6ae3-44bc-8959-21ed6f3c76b3)
 ![textures are distorting](https://github.com/2004scape/Client2/assets/76214316/07c6cb84-1fbd-4877-af75-53fbd2ff5a40)
 ![fixed textures distorting](https://github.com/2004scape/Client2/assets/76214316/2b29eb86-1df5-45d1-b5ef-761baae320f5)
+![iphone](https://github.com/2004scape/Client2/assets/76214316/685497b8-b72e-4d1d-ae8b-8d34480ebdee)
+![android](https://github.com/2004scape/Client2/assets/76214316/9fc2b361-68ed-438c-8f56-bd5162324488)
